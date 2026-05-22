@@ -1,0 +1,13 @@
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: 24px; }
+h2 { margin-top: 0; color: #0e2a47; }
+.list ul { list-style: none; padding: 0; margin: 0; }
+.list li { display: flex; align-items: center; gap: 12px; padding: 8px 12px;
+
+border-radius: 6px; cursor: pointer; }
+
+.list li:hover { background: #f1f5f9; }
+.list li.selected { background: #fee2e8; color: #b80029; }
+.badge { display: inline-flex; align-items: center; justify-content: center;
+width: 32px; height: 32px; background: #0e2a47; color: #fff;
+border-radius: 50%; font-size: 12px; font-weight: 600; }
+.empty, .hint { color: #6b7280; font-style: italic; }

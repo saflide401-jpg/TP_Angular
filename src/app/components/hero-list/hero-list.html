@@ -1,0 +1,27 @@
+<p>hero-list works!</p>
+<section class="layout">
+<aside class="list">
+<h2>Héros</h2>
+@if (heroes().length === 0) {
+<p class="empty">Aucun héros pour l'instant.</p>
+} @else {
+<ul>
+@for (hero of heroes(); track hero.id) {
+<li (click)="select(hero)"
+[class.selected]="isSelected(hero)"
+[style.fontWeight]="isSelected(hero) ? '600' : '400'">
+<span class="badge">{{ hero.name | initials }}</span>
+<span>{{ hero.name | uppercase }}</span>
+</li>
+}
+</ul>
+}
+</aside>
+<main class="detail">
+@if (selected(); as hero) {
+<app-hero-detail [hero]="hero" (save)="onSave($event)" />
+} @else {
+<p class="hint">̷ Sélectionnez un héros dans la liste.</p>
+}
+</main>
+</section>

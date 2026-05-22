@@ -1,0 +1,13 @@
+.card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; background: #fff;
+ }
+.card header { display: flex; justify-content: space-between; align-items: baseline; }
+.card h3 { margin: 0; color: #0e2a47; }
+.card small { color: #6b7280; }
+label { display: block; margin-top: 12px; font-size: 0.9rem; color: #374151; }
+input { display: block; width: 100%; margin-top: 4px; padding: 6px 8px;
+border: 1px solid #cbd5e1; border-radius: 4px; }
+.actions { display: flex; gap: 8px; margin-top: 16px; }
+button { padding: 6px 12px; border-radius: 4px; border: 1px solid #cbd5e1;
+
+background: #fff; cursor: pointer; }
+button.primary { background: #dd0031; color: #fff; border-color: #dd0031; }

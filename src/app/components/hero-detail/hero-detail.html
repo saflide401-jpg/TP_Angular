@@ -1,0 +1,26 @@
+<p>hero-detail works!</p>
+
+@if (hero(); as h) {
+<article class="card">
+<header>
+<h3>{{ h.name }}</h3>
+<small>#{{ h.id }}</small>
+</header>
+@if (!draft) {
+<p><strong>Pouvoir :</strong> {{ h.power }}</p>
+<p><strong>Né(e) le :</strong> {{ h.birthday | date:'longDate' }}</p>
+<button (click)="startEdit()">Modifier</button>
+} @else {
+<label>Nom
+<input type="text" [(ngModel)]="draft.name" name="name">
+</label>
+<label>Pouvoir
+<input type="text" [(ngModel)]="draft.power" name="power">
+</label>
+<div class="actions">
+<button class="primary" (click)="commit()">Enregistrer</button>
+<button (click)="cancel()">Annuler</button>
+</div>
+}
+</article>
+}
